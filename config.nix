@@ -64,6 +64,13 @@
         # The grammarToPlugin will build the parser and make it available as a plugin.
         # Queries have to be managed manually.
 
+        pkgs.vimPlugins.nvim-treesitter-parsers.svelte
+        pkgs.vimPlugins.nvim-treesitter-parsers.html
+        pkgs.vimPlugins.nvim-treesitter-parsers.javascript
+        pkgs.vimPlugins.nvim-treesitter-parsers.typescript
+        pkgs.vimPlugins.nvim-treesitter-parsers.css
+        pkgs.vimPlugins.nvim-treesitter-parsers.scss
+
         # Pin gdscript parser from github as the nixos-unstable doesn't have it
         (pkgs.neovimUtils.grammarToPlugin (
           pkgs.tree-sitter.buildGrammar {
