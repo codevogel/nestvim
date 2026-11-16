@@ -28,6 +28,8 @@
     lua-language-server
     roslyn-ls
     vscode-langservers-extracted
+    svelte-language-server
+    typescript-language-server
 
     # Linters
     eslint

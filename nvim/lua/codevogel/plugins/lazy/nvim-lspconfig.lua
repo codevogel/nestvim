@@ -25,7 +25,8 @@ return {
       nixd = {},
       gdscript = {},
       gdshader_lsp = {},
-      tsserver = {},
+      ts_ls = {},
+      svelte = {},
       eslint = {},
       cssls = {},
     }
