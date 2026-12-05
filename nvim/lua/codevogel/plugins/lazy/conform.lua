@@ -25,9 +25,11 @@ return {
     vim.api.nvim_create_autocmd("BufWritePre", {
       pattern = "*",
       callback = function(args)
+        -- csharpier spawns a .NET process per run (~0.5s startup), so give it more time
+        local ft = vim.bo[args.buf].filetype
         require("conform").format({
           bufnr = args.buf,
-          timeout_ms = 500,
+          timeout_ms = ft == "cs" and 3000 or 500,
           lsp_format = "fallback",
         })
       end,
